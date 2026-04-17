@@ -40,13 +40,13 @@ npm run dev
 Create a `.env` file in the project root with the following values:
 
 ```env
-VITE_FIREBASE_API_KEY=AIzaSyBYoXY7uSp1QneQQkt7MCUn4KvGgqTn3J0
-VITE_FIREBASE_AUTH_DOMAIN=walletix-25d27.firebaseapp.com
-VITE_FIREBASE_PROJECT_ID=walletix-25d27
-VITE_FIREBASE_STORAGE_BUCKET=walletix-25d27.firebasestorage.app
-VITE_FIREBASE_MESSAGING_SENDER_ID=952431801318
-VITE_FIREBASE_APP_ID=1:952431801318:web:2373842fb91e46da191c27
-VITE_FIREBASE_MEASUREMENT_ID=G-W010CM3Q5W
+VITE_FIREBASE_API_KEY=
+VITE_FIREBASE_AUTH_DOMAIN=
+VITE_FIREBASE_PROJECT_ID=
+VITE_FIREBASE_STORAGE_BUCKET=
+VITE_FIREBASE_MESSAGING_SENDER_ID=
+VITE_FIREBASE_APP_ID=
+VITE_FIREBASE_MEASUREMENT_ID=
 ```
 
 > These values are currently taken from the existing Firebase config in the project. If you want to use your own Firebase project, replace them with your own settings.
