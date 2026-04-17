@@ -1,0 +1,66 @@
+.card {
+  background: #ffffff;
+  border: 1px solid #f0eff8;
+  border-radius: 16px;
+  padding: 24px 20px;
+  height: 100%;
+}
+
+.title {
+  margin: 0 0 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.amountRow {
+  margin-bottom: 14px;
+}
+
+.spent {
+  font-size: 30px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.total {
+  font-size: 18px;
+  font-weight: 500;
+  color: #9ca3af;
+}
+
+.trackWrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.track {
+  flex: 1;
+  height: 10px;
+  background: #ede9fe;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background: linear-gradient(90deg, #7c3aed, #a78bfa);
+  border-radius: 999px;
+  transition: width 0.6s ease;
+}
+
+.pct {
+  font-size: 13px;
+  font-weight: 600;
+  color: #7c3aed;
+  min-width: 34px;
+  text-align: right;
+}
+
+.remaining {
+  margin: 0;
+  font-size: 12px;
+  color: #9ca3af;
+}

@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+:root {
+  --bg-color: #f5f7fa;
+  --text-color: #1e1e2f;
+  --card-bg: #ffffff;
+  --primary: #4f46e5;
+  --secondary: #22c55e;
+  --danger: #ef4444;
+}
+
+[data-theme="dark"] {
+  --bg-color: #121212;
+  --text-color: #e5e5e5;
+  --card-bg: #1e1e1e;
+  --primary: #6366f1;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}

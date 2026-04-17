@@ -1,0 +1,21 @@
+.row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  gap: 16px;
+}
+
+.divider {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 14px 0;
+}
+
+.row span:first-child {
+  color: #6b7280;
+}
+
+.row span:last-child {
+  color: #111827;
+  font-weight: 600;
+}
